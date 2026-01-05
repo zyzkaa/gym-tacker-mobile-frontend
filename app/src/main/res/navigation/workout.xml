@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/workout"
+    app:startDestination="@id/plan_choice">
+
+    <fragment
+        android:id="@+id/plan_choice"
+        android:name="pl.edu.wat.fragment.WorkoutPlansFragment">
+
+        <action
+            android:id="@+id/plan_choice_to_workout"
+            app:destination="@id/workout_track" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/workout_track"
+        android:name="pl.edu.wat.fragment.WorkoutTrackFragment">
+
+        <argument
+            android:name="dayId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/workout_details"
+        android:name="pl.edu.wat.fragment.WorkoutDetailsFragment">
+
+        <argument
+            android:name="workoutId"
+            app:argType="integer" />
+
+    </fragment>
+</navigation>

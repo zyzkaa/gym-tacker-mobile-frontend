@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    <color name="purple_200">#FFBB86FC</color>-->
+<!--    <color name="purple_500">#FF6200EE</color>-->
+<!--    <color name="purple_700">#FF3700B3</color>-->
+<!--    <color name="teal_200">#FF03DAC5</color>-->
+<!--    <color name="teal_700">#FF018786</color>-->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_primary">#7B1FA2</color>
+    <color name="light_primary">#E1BEE7</color>
+    <color name="primary">#9C27B0</color>
+    <color name="text">#FFFFFF</color>
+    <color name="accent">#4CAF50</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="divider">#757575</color>
+    
+
+<!--    <color name="primaryLight">#c402ee</color>-->
+<!--    <color name="primaryVariantLight">#f56bb8</color>-->
+<!--    <color name="secondaryLight">#2dee02</color>-->
+<!--    <color name="secondaryVariantLight">#00a239</color>-->
+
+<!--    <color name="primaryDark">#4c0660</color>-->
+<!--    <color name="primaryVariantDark">#86187f</color>-->
+<!--    <color name="secondaryDark">#1a6006</color>-->
+<!--    <color name="secondaryVariantDark">#3e8f27</color>-->
+
+<!--    <color name="gray">#464646</color>-->
+<!--    <color name="gray_light">#CCCCCC</color>-->
+
+<!--    <color name="AddColor">#8BC34A</color>-->
+<!--    <color name="ConfirmColor">#4CAF50</color>-->
+<!--    <color name="EditColor">#00BCD4</color>-->
+<!--    <color name="RemoveColor">#E91E63</color>-->
+<!--    <color name="colorSurfaceVariant">#F5F5F5</color>-->
+
+</resources>

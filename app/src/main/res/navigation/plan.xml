@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/plan"
+    app:startDestination="@id/plan_creator">
+
+    <fragment
+        android:id="@+id/plan_creator"
+        android:name="pl.edu.wat.fragment.PlanCreatorFragment"
+        android:label="plan creation">
+
+        <action
+            android:id="@+id/plan_to_day_creator"
+            app:destination="@id/day_creator" />
+
+        <action
+            android:id="@+id/plan_creator_to_details"
+            app:destination="@id/plan_details"
+            app:popUpTo="@id/plan_creator"
+            app:popUpToInclusive="true"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/day_creator"
+        android:name="pl.edu.wat.fragment.DayCreatorFragment">
+
+        <argument
+            android:name="day"
+            app:argType="pl.edu.wat.data.DayWithData"
+            app:nullable="true" />
+
+        <action
+            android:id="@+id/day_to_search"
+            app:destination="@id/search" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/search"
+        android:name="pl.edu.wat.fragment.ExerciseSearchFragment">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/plan_details"
+        android:name="pl.edu.wat.fragment.PlanDetailsFragment">
+        <argument
+            android:name="planId"
+            app:argType="integer" />
+    </fragment>
+</navigation>

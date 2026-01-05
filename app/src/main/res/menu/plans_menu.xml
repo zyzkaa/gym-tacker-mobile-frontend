@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_add_plan" android:title="@string/add_plan" />
+    <item android:id="@+id/action_generate_plan" android:title="@string/generate_plan" />
+    <item android:id="@+id/action_find_plan" android:title="@string/find_plan" />
+</menu>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/trainingsFragment"
+        android:title="@string/dashboard_trainigs"
+        android:icon="@drawable/baseline_fitness_center_24" />
+
+    <item
+        android:id="@+id/plansFragment"
+        android:title="@string/dashboard_plans"
+        android:icon="@drawable/baseline_assignment_24" />
+
+    <item
+        android:id="@+id/statsFragment"
+        android:title="@string/dashboard_stats"
+        android:icon="@drawable/baseline_timeline_24" />
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:title="@string/dashboard_settings"
+        android:icon="@drawable/baseline_settings_24" />
+</menu>
